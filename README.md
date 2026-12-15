@@ -46,7 +46,7 @@ Share just the apps you want. Each app opens in its own window or tab.
 - Each app gets its own window/tab
 - Seamless switching between apps/desktops
 
-<img src="assets/apps.webp" alt="Warptail streaming just ZBrush from a Windows PC to a Mac, in its own window, with live stream stats" width="900">
+<img src="assets/apps-zbrush2.webp" alt="ZBrush on a Windows PC, streamed as a single app window in Warptail" width="900">
 
 ## Games: press play, stream the game
 
